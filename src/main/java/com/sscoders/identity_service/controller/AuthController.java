@@ -5,7 +5,6 @@ import com.sscoders.identity_service.dto.JwtResponse;
 import com.sscoders.identity_service.dto.RefreshTokenRequest;
 import com.sscoders.identity_service.entity.RefreshToken;
 import com.sscoders.identity_service.entity.UserCredential;
-import com.sscoders.identity_service.service.AuthService;
 import com.sscoders.identity_service.service.JwtService;
 import com.sscoders.identity_service.service.RefreshTokenService;
 import org.slf4j.Logger;
